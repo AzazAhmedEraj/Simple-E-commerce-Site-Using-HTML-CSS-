@@ -26,4 +26,5 @@ You can personalize this template by modifying the product and image data direct
 3. Customize the content and images as needed in the code.
 
 ```bash
-git clone https://github.com/AzazAhmedEraj/Simple-E-commerce-Site-Using-HTML-CSS-.git
+git clone https://github.com/AzazAhmedEraj/Simple-E-commerce-Site-Using-HTML-CSS-JS.git
+
